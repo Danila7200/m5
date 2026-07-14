@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW M5 Енциклопедія | Усі покоління та мотори</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            display: flex;
+        }
+
+        /* Бокове меню (Вікі-навігація) */
+        aside {
+            width: 300px;
+            background-color: #1f2833;
+            height: 100vh;
+            position: fixed;
+            padding: 30px 20px;
+            border-right: 2px solid #45f3ff;
+            overflow-y: auto;
+        }
+
+        aside h1 {
+            color: #fff;
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        aside p {
+            font-size: 12px;
+            color: #45f3ff;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .wiki-menu {
+            list-style: none;
+        }
+
+        .wiki-menu li {
+            margin-bottom: 15px;
+        }
+
+        .wiki-menu button {
+            background: none;
+            border: none;
+            color: #c5c6c7;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            text-align: left;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .wiki-menu button:hover, .wiki-menu button.active {
+            background-color: #45f3ff;
+            color: #0b0c10;
+            font-weight: bold;
+        }
+
+        /* Головний контент */
+        main {
+            margin-left: 300px;
+            padding: 40px;
+            width: calc(100% - 300px);
+        }
+
+        .generation-content {
+            display: none;
+        }
+
+        .generation-content.active {
+            display: block;
+        }
+
+        h2 {
+            font-size: 36px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .years {
+            color: #45f3ff;
+            font-size: 18px;
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .car-img-placeholder {
+            width: 100%;
+            height: 350px;
+            background: linear-gradient(135deg, #1f2833, #0b0c10);
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #45f3ff;
+            border: 1px solid #1f2833;
+            font-size: 1.2rem;
+        }
+
+        p.desc {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        /* Вікі-таблиці моторів */
+        h3 {
+            color: #fff;
+            margin-bottom: 15px;
+            font-size: 22px;
+            border-bottom: 1px solid #1f2833;
+            padding-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+            background-color: #12161c;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #1f2833;
+        }
+
+        th {
+            background-color: #1f2833;
+            color: #45f3ff;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #1a2129;
+        }
+
+        /* Адаптивність */
+        @media (max-width: 768px) {
+            body { flex-direction: column; }
+            aside { width: 100%; height: auto; position: relative; border-right: none; border-bottom: 2px solid #45f3ff; }
+            main { margin-left: 0; width: 100%; padding: 20px; }
+            .wiki-menu { display: flex; overflow-x: auto; gap: 10px; padding-bottom: 10px; }
+            .wiki-menu li { margin-bottom: 0; }
+            .wiki-menu button { white-space: nowrap; }
+        }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <h1>BMW M5 Wiki</h1>
+        <p>Енциклопедія Поколінь</p>
+        <ul class="wiki-menu">
+            <li><button class="active" onclick="showGen('e28')">M5 E28 (Перше)</button></li>
+            <li><button onclick="showGen('e39')">M5 E39 (Легенда)</button></li>
+            <li><button onclick="showGen('e60')">M5 E60 (V10 Монстр)</button></li>
+            <li><button onclick="showGen('f90')">M5 F90 (Повний привід)</button></li>
+        </ul>
+    </aside>
+
+    <main>
+        
+        <div id="e28" class="generation-content active">
+            <h2>BMW M5 (E28)</h2>
+            <span class="years">Роки випуску: 1984 – 1988</span>
+            <div class="car-img-placeholder">[Фото першої в світі M5 E28]</div>
+            <p class="desc">Перше покоління легендарного седана M5. Будувалося вручну відділенням BMW Motorsport. На момент виходу це був найшвидший серійний седан у світі, що поєднував комфорт сімейного авто та потужність спорткара.</p>
+            
+            <h3>Технічні характеристики двигунів</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Мотор</th>
+                        <th>Об'єм</th>
+                        <th>Потужність</th>
+                        <th>Крутний момент</th>
+                        <th>0-100 км/год</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>M88/3 (Європа)</td>
+                        <td>3.5 л (Рядна шістка)</td>
+                        <td>286 к.с.</td>
+                        <td>340 Нм</td>
+                        <td>6.5 сек</td>
+                    </tr>
+                    <tr>
+                        <td>S38B35 (США)</td>
+                        <td>3.5 л (Рядна шістка)</td>
+                        <td>256 к.с.</td>
+                        <td>330 Нм</td>
+                        <td>6.9 сек</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div id="e39" class="generation-content">
+            <h2>BMW M5 (E39)</h2>
+            <span class="years">Роки випуску: 1998 – 2003</span>
+            <div class="car-img-placeholder">[Фото легендарної M5 E39]</div>
+            <p class="desc">Покоління E39 вважається багатьма фанатами найкращою M5 в історії. Вона отримала потужний атмосферний V8 двигун та виключно 6-ступеневу механічну коробку передач, що дарувало неймовірні емоції від керування.</p>
+            
+            <h3>Технічні характеристики двигунів</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Мотор</th>
+                        <th>Об'єм</th>
+                        <th>Потужність</th>
+                        <th>Крутний момент</th>
+                        <th>0-100 км/год</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S62B50</td>
+                        <td>4.9 л (V8)</td>
+                        <td>400 к.с.</td>
+                        <td>500 Нм</td>
+                        <td>5.3 сек</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div id="e60" class="generation-content">
+            <h2>BMW M5 (E60)</h2>
+            <span class="years">Роки випуску: 2005 – 2010</span>
+            <div class="car-img-placeholder">[Фото гучної M5 E60 V10]</div>
+            <p class="desc">Божевільне покоління, створене з використанням технологій Формули-1. Під капотом встановлено високооборотистий атмосферний V10 двигун, який звучить як справжній гоночний болід.</p>
+            
+            <h3>Технічні характеристики двигунів</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Мотор</th>
+                        <th>Об'єм</th>
+                        <th>Потужність</th>
+                        <th>Крутний момент</th>
+                        <th>0-100 км/год</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S85B50</td>
+                        <td>5.0 л (V10)</td>
+                        <td>507 к.с.</td>
+                        <td>520 Нм</td>
+                        <td>4.7 сек</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div id="e60" id="f90" class="generation-content">
+            <h2>BMW M5 (F90)</h2>
+            <span class="years">Роки випуску: 2017 – 2023</span>
+            <div class="car-img-placeholder">[Фото повнопривідної M5 F90]</div>
+            <p class="desc">Перша в історії M5, яка отримала систему повного приводу M xDrive (з можливістю повного відключення передньої осі для дрифту). Завдяки подвійному турбонаддуву V8, це авто має динаміку сучасних суперкарів.</p>
+            
+            <h3>Технічні характеристики двигунів</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Мотор / Версія</th>
+                        <th>Об'єм</th>
+                        <th>Потужність</th>
+                        <th>Крутний момент</th>
+                        <th>0-100 км/год</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S63B44T4 (Base)</td>
+                        <td>4.4 л (V8 Twin-Turbo)</td>
+                        <td>600 к.с.</td>
+                        <td>750 Нм</td>
+                        <td>3.4 сек</td>
+                    </tr>
+                    <tr>
+                        <td>S63B44T4 (Competition)</td>
+                        <td>4.4 л (V8 Twin-Turbo)</td>
+                        <td>625 к.с.</td>
+                        <td>750 Нм</td>
+                        <td>3.3) сек</td>
+                    </tr>
+                    <tr>
+                        <td>S63B44T4 (CS)</td>
+                        <td>4.4 л (V8 Twin-Turbo)</td>
+                        <td>635 к.с.</td>
+                        <td>750 Нм</td>
+                        <td>3.0 сек</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <script>
+        function showGen(genId) {
+            // Ховаємо всі покоління
+            const contents = document.querySelectorAll('.generation-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            // Знімаємо активний клас з усіх кнопок
+            const buttons = document.querySelectorAll('.wiki-menu button');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            // Показуємо вибране покоління
+            const targetContent = document.getElementById(genId);
+            if(targetContent) {
+                targetContent.classList.add('active');
+            }
+
+            // Робимо клікнуту кнопку активною
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
